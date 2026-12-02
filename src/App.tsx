@@ -4,6 +4,8 @@ import './App.css'
 const stocks = [
   { symbol: 'AAPL', name: 'Apple' },
   { symbol: 'MSFT', name: 'Microsoft' },
+  { symbol: 'TSLA', name: 'Tesla' },
+  { symbol: 'META', name: 'Meta' },
 ] as const
 
 type StockSymbol = (typeof stocks)[number]['symbol']
@@ -79,6 +81,8 @@ function App() {
   const [quotes, setQuotes] = useState<Record<StockSymbol, QuoteState>>({
     AAPL: { status: 'loading' },
     MSFT: { status: 'loading' },
+    TSLA: { status: 'loading' },
+    META: { status: 'loading' },
   })
 
   const refreshQuotes = useCallback(() => {
@@ -89,6 +93,8 @@ function App() {
       setQuotes({
         AAPL: { status: 'error', message },
         MSFT: { status: 'error', message },
+        TSLA: { status: 'error', message },
+        META: { status: 'error', message },
       })
       return
     }
@@ -98,6 +104,8 @@ function App() {
     setQuotes({
       AAPL: { status: 'loading' },
       MSFT: { status: 'loading' },
+      TSLA: { status: 'loading' },
+      META: { status: 'loading' },
     })
 
     stocks.forEach(async ({ symbol }) => {
@@ -267,7 +275,7 @@ function App() {
                   <article className="market-card" key={symbol}>
                     <div className="market-company">
                       <span className="market-monogram" aria-hidden="true">
-                        {symbol === 'AAPL' ? 'A' : 'M'}
+                        {symbol.slice(0, 1)}
                       </span>
                       <div>
                         <h4>{name}</h4>
