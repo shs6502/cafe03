@@ -73,6 +73,42 @@ const menuItems = [
       'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=85',
     alt: '따뜻한 차와 커피가 놓인 테이블',
   },
+  {
+    number: '05',
+    name: '플로럴 플랫 화이트',
+    description: '더블 리스트레토와 고운 밀크폼의 조화',
+    price: '7,500',
+    image:
+      'https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=900&q=85',
+    alt: '섬세한 라테 아트가 담긴 플랫 화이트',
+  },
+  {
+    number: '06',
+    name: '솔티드 카라멜 라떼',
+    description: '수제 카라멜과 소금 한 꼬집을 더한 라떼',
+    price: '8,000',
+    image:
+      'https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=85',
+    alt: '따뜻한 라떼 한 잔',
+  },
+  {
+    number: '07',
+    name: '자몽 로즈마리 에이드',
+    description: '산뜻한 자몽과 향긋한 로즈마리를 담은 에이드',
+    price: '8,500',
+    image:
+      'https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=85',
+    alt: '과일과 허브를 곁들인 시원한 음료',
+  },
+  {
+    number: '08',
+    name: '캐모마일 블렌드 티',
+    description: '은은한 꽃향으로 하루를 포근하게 마무리하는 차',
+    price: '7,000',
+    image:
+      'https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=900&q=85',
+    alt: '따뜻하게 우려낸 허브티',
+  },
 ]
 
 function App() {
